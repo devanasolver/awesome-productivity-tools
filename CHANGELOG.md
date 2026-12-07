@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add Orkas to AI for personal productivity.
+
 ## 2026-10-18
 
 - First version: 54 verified repos in 8 categories.
