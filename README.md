@@ -113,6 +113,7 @@ Summaries, inbox help and voice notes.
 - [ollama/ollama](https://github.com/ollama/ollama) ![stars](https://img.shields.io/github/stars/ollama/ollama?style=flat&label=%E2%98%85) - Run large language models locally. _(MIT)_
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) ![stars](https://img.shields.io/github/stars/open-webui/open-webui?style=flat&label=%E2%98%85) - Self-hosted web interface for local and hosted language models. _(check repo)_
 - [openai/whisper](https://github.com/openai/whisper) ![stars](https://img.shields.io/github/stars/openai/whisper?style=flat&label=%E2%98%85) - General-purpose speech recognition model, useful for voice notes. _(MIT)_
+- [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) ![stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=flat&label=%E2%98%85) - A local-first desktop workspace that breaks goals into tasks and coordinates AI assistants around project files. The app is free, and chosen model services may charge (by the author). _(MIT)_
 
 ## Files, passwords and sync
 
